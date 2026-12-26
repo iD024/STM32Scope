@@ -1,0 +1,7 @@
+PySide6>=6.6
+pyqtgraph>=0.13.4
+numpy>=1.24
+scipy>=1.10
+pyserial>=3.5
+matplotlib>=3.7   # optional: simulations/filter_sim.py --plot / --save
+pytest>=7.0       # optional: software/tests

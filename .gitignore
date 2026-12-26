@@ -1,0 +1,44 @@
+# ---- Windows / editors
+*:Zone.Identifier
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# ---- KiCad
+*.kicad_prl
+*-backups/
+*.bak
+*.bck
+*.lck
+\#auto_saved_files#
+_autosave-*
+fp-info-cache
+*.kicad_sch-bak
+*-cache.lib
+hardware/kicad/production/
+hardware/kicad/plots/
+# KiCad 10 keeps its own local history (with a nested git repo) here
+hardware/kicad/.history/
+
+# ---- Firmware (STM32 / CMake)
+firmware/build/
+firmware/build-*/
+firmware/third_party/
+firmware/tests/test_scpi
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+compile_commands.json
+
+# ---- Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+simulations/*.png
