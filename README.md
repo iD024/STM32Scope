@@ -71,20 +71,6 @@ python main.py --demo --waveform square --freq 5000    # sine|square|triangle|no
 Demo mode replaces the board with a software copy that sends the same kind of bytes, so the app's reading, checking and drawing
 code really runs. It copies the gain, shift, clipping and trigger, but **not** the 156 kHz filter.
 
-## Problems found and fixed
-
-Checking the first schematic against the datasheets and the real module showed it would not have worked:
-
-| Problem | What would have happened | Fix |
-|---|---|---|
-| Power pins of the STM32 module were guessed | 5 V into 3.3 V parts | Used the real pinout of my module |
-| Four signals were on the wrong socket pins | No signal and no trigger | Corrected, and now checked by a script |
-| The −5 V chip's shutdown pin was tied to ground | Chip always off, no −5 V | Tied to +5 V, as the datasheet says |
-| All 3.3 V chips were fed through a 20 Ω resistor | About 0.45 V lost, signal cut off | Direct feed; the resistor now supplies only the reference |
-| One part had no valid footprint | The PCB could not be made | Replaced with a standard one |
-
-Details: [Rev1.1_Board_Changes.md](docs/Rev1.1_Board_Changes.md).
-
 ## Known limits
 
 - In 10:1 mode, fast signals read too low (calculated: 11 % at 10 kHz, 21 % at 100 kHz) unless the optional trimmer C305 is fitted and adjusted.
