@@ -181,7 +181,7 @@ Volts at the input = `(code − MID) × VPC × attenuation`.
 frequency counter). I scaled it down to one channel that I could build with the parts I had.
 
 **AI help:** I used an AI assistant (Claude Code) to make the PCB, redraw my schematic on one page, check it against the datasheets
-(which found the problems listed above), and write these documents.
+, and write these documents.
 
 ## License
 
